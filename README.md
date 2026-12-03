@@ -4,6 +4,13 @@
 
 > A rowboat with a gull on rippling water, dithered into dot glyphs in 24-bit colour, from green day through gold sunset to navy night, right in your terminal.
 
+## Screenshots
+
+![PythonDottedDitherBoatTerminal screenshot 1](screenshots/screenshot-1.jpg)
+![PythonDottedDitherBoatTerminal screenshot 2](screenshots/screenshot-2.jpg)
+![PythonDottedDitherBoatTerminal screenshot 3](screenshots/screenshot-3.jpg)
+![PythonDottedDitherBoatTerminal screenshot 4](screenshots/screenshot-4.jpg)
+
 ## Overview
 
 PythonDottedDitherBoatTerminal is the terminal edition of the ThreeJSDottedDitherBoat three.js piece. A small rowboat sits on calm water with a gull on its stern, and rings spread out from the hull. Every cell is dithered between a few palette tones with the glyphs ` · • ●` and full blocks, using an 8x8 ordered (Bayer) threshold anchored to surface coordinates: the water's pattern stays on the water and the boat's pattern travels with the boat. It is one Python file with no dependencies.
