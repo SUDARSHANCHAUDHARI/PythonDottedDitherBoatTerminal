@@ -1,4 +1,4 @@
-# DottedDitherBoatTerminal
+# PythonDottedDitherBoatTerminal
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
@@ -6,7 +6,7 @@
 
 ## Overview
 
-DottedDitherBoat is the terminal edition of the three.js piece of the same name. A small rowboat sits on calm water with a gull on its stern, and rings spread out from the hull. Every cell is dithered between a few palette tones with the glyphs ` · • ●` and full blocks, using an 8x8 ordered (Bayer) threshold anchored to surface coordinates: the water's pattern stays on the water and the boat's pattern travels with the boat. It is one Python file with no dependencies.
+PythonDottedDitherBoatTerminal is the terminal edition of the ThreeJSDottedDitherBoat three.js piece. A small rowboat sits on calm water with a gull on its stern, and rings spread out from the hull. Every cell is dithered between a few palette tones with the glyphs ` · • ●` and full blocks, using an 8x8 ordered (Bayer) threshold anchored to surface coordinates: the water's pattern stays on the water and the boat's pattern travels with the boat. It is one Python file with no dependencies.
 
 ## Features
 
@@ -21,8 +21,8 @@ DottedDitherBoat is the terminal edition of the three.js piece of the same name.
 ## Usage
 
 ```sh
-git clone https://github.com/SUDARSHANCHAUDHARI/DottedDitherBoatTerminal.git
-cd DottedDitherBoatTerminal
+git clone https://github.com/SUDARSHANCHAUDHARI/PythonDottedDitherBoatTerminal.git
+cd PythonDottedDitherBoatTerminal
 ```
 
 ```sh

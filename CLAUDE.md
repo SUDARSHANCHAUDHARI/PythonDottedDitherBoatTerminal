@@ -1,4 +1,4 @@
-# Claude Code — DottedDitherBoatTerminal
+# Claude Code — PythonDottedDitherBoatTerminal
 
 Shared instructions live in `AGENTS.md`. Claude Code does not read `AGENTS.md` by itself, so the import below is what loads it.
 
