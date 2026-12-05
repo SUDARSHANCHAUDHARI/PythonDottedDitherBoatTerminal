@@ -1,5 +1,7 @@
 # PythonDottedDitherBoatTerminal
 
+**Web version:** https://ditherboat.sudarshantechlabs.com
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
 > A rowboat with a gull on rippling water, dithered into dot glyphs in 24-bit colour, from green day through gold sunset to navy night, right in your terminal.
