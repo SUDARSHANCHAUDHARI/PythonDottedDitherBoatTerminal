@@ -812,6 +812,8 @@ def run_live(app):
     def on_winch(_s, _f):
         resized[0] = True
     signal.signal(signal.SIGWINCH, on_winch)
+    for sig in (signal.SIGTERM, signal.SIGHUP):
+        signal.signal(sig, lambda n, _: sys.exit(128 + n))
     try:
         tty.setcbreak(fd)
         out.write('\x1b[?1049h\x1b[?25l\x1b[2J')
