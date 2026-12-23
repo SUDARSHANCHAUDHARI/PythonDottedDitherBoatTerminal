@@ -855,6 +855,8 @@ def run_live(app):
                     elif c == 'r':
                         app.time = 0.0
                         app.paused = False
+    except KeyboardInterrupt:
+        pass
     finally:
         termios.tcsetattr(fd, termios.TCSADRAIN, old)
         out.write('\x1b[0m\x1b[?25h\x1b[?1049l')
